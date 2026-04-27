@@ -1,0 +1,27 @@
+import random
+
+flashcards = [
+    ("Slippery Slope Fallacy", "Arguing that a small first step will inevitably lead to extreme consequences without enough evidence."),
+    ("Either-Or Fallacy (False Dilemma)", "Presenting only two options when more actually exist."),
+    ("Bandwagon Fallacy", "Assuming something is true or better because many people believe it."),
+    ("Red Herring Fallacy", "Introducing irrelevant information to distract from the main argument."),
+    ("Ad Hominem", "Attacking the person instead of the argument."),
+    ("False Analogy / False Equivalence", "Comparing two things as if they are similar when key differences exist."),
+    ("Confirmation Bias", "Favoring information that supports existing beliefs and ignoring opposing evidence."),
+    ("Hasty Generalization", "Drawing a broad conclusion from too little evidence."),
+    ("Post Hoc Ergo Propter Hoc", "Assuming that because one event followed another, it caused it."),
+    ("No True Scotsman", "Redefining a group to exclude counterexamples."),
+    ("Sunk Cost Fallacy", "Continuing something because of past investment rather than current value."),
+    ("Strawman Fallacy", "Misrepresenting an argument to make it easier to attack.")
+]
+
+print("Flashcards — press Enter to reveal the definition. Ctrl+C to exit.\n")
+
+while True:
+    term, definition = random.choice(flashcards)
+    
+    print(f"\nTerm: {term}")
+    input("Press Enter to see the definition...")
+    
+    print(f"Definition: {definition}")
+    input("Press Enter for the next card...")
